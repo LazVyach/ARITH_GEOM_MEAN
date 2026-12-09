@@ -8,9 +8,6 @@ import math
 while True:
 
     numbers = [int(x) for x in input('Enter a series of numbers separated by spaces to calculate the arithmetic and geometric means: ').split()]
-
-    if ValueError:
-        print(f'{RED}Incorrect input!{RESET}')
         
     n = len(numbers)
 
