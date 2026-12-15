@@ -1,2 +1,2 @@
-# 📊 **ARITH_GEOM_MEAN** - скрипт на Pythone, позволяющий вычислять среднее арифметическое и геометрическое у введенного вами ряда чисел.
-# 🔢 Количество чисел может быть любое (ЗАПИСЫВТЬ ТОЛЬКО ЧЕРЕЗ ПРОБЕЛ).
+# (РУС) 📊 **ARITH_GEOM_MEAN** - скрипт на Pythone, позволяющий вычислять среднее арифметическое и геометрическое у введенного вами ряда чисел. Количество чисел может быть любое (ЗАПИСЫВАТЬ ТОЛЬКО ЧЕРЕЗ ПРОБЕЛ).
+# (ENG) 📊 **ARITH_GEOM_MEAN** - a Python script that allows you to calculate the arithmetic and geometric mean of the series of numbers you enter. The number of numbers can be any (WRITE ONLY WITH A SPACE). 
